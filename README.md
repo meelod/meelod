@@ -35,7 +35,6 @@ Open-source kinetic Monte Carlo simulation library for surface chemistry — Pyt
 
 ## Other Projects
 
-- **[Firefly Intel](https://github.com/Tarrucks/Firefly-MOSAIC)** — On-device sensor-fusion prototype with synthetic feeds, a live dashboard, and offline natural-language commands. FastAPI + React + Ollama.
 - **[Event Analytics Platform](https://github.com/meelod/event-analytics)** — Mixpanel-style analytics with natural-language → SQL via GPT-4o. FastAPI + React + DuckDB.
 - **[PartSelect RAG Chatbot](https://github.com/meelod/rag-chatbot)** — Product assistant with semantic search over scraped docs. React + Node + ChromaDB.
 - **[Analogous Document Discovery](https://github.com/meelod/web-crawler)** — Crawler that finds all versions of a recurring document from a seed URL. FastAPI + Gemini + SSE streaming.
