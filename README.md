@@ -7,6 +7,15 @@ Software engineer building trading systems, full-stack apps, and the occasional 
 ### 🚀 [NASA Glenn — Beginner's Guide to Aeronautics](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/)
 Built interactive simulation models powering 150+ educational pages on aerodynamics and propulsion, with Section 508 accessibility compliance. Live site serves 8M+ annual visitors.
 
+### 👔 Wardrobe
+I didn't really know what clothes I had, so I built a place to see them all and get more creative with how I combine them. It suggests outfits for the weather and occasion, and shows them on a model I can dress piece by piece.
+
+[![Dressing the model in different outfits](wardrobe/preview.gif)](wardrobe/demo.mp4)
+
+- Outfits come from rules I can explain (color, warmth and how dressy a piece is), and every suggestion says why it works
+- Built for sharing: visitors can try everything, only I can change it, and my personal details are left out of the public version
+- React, TypeScript and Node. The model pictures are AI-made and labeled that way
+
 ### 📄 [arXiv Trend Radar](https://arxiv-trend-radar.vercel.app)
 Daily AI briefings + weekly trend and gap analysis surfacing research-industry mismatches and startup ideas from arXiv. Ingests roughly 1,500 papers/day across 14 CS/EE/quant categories.
 - Python OAI-PMH pipeline + React/TypeScript/Vite frontend on Vercel
