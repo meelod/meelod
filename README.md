@@ -21,6 +21,7 @@ Daily arXiv briefings, weekly trends, and a running AI policy reading list. Sort
 - Python pipeline on GitHub Actions, with a React/TypeScript/Vite frontend on Vercel
 - Open-source embeddings (`bge-small-en-v1.5`) and KMeans clustering, tracked week to week
 - Growth measured by each topic's share of arXiv, so holidays and deadlines don't skew it
+- First built on GPT models and OpenAI embeddings, then rebuilt to run without an LLM: no API costs, and every summary is quoted from the paper's own abstract
 
 ### 🎮 [Drum Beat VR](https://meelod-waheed.itch.io/drum-beat-vr)
 Immersive VR drumming game built in Unity/C# for Oculus Quest. [Watch the demo](https://www.linkedin.com/posts/meelod_check-out-my-project-httpslnkdinepbn2eqt-activity-7201341496216743936-2Rps).
