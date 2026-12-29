@@ -44,6 +44,7 @@ Open-source kinetic Monte Carlo simulation library for surface chemistry — Pyt
 
 ## Other Projects
 
+- **Private AI project** — Part of a team selected for the **Defense Innovation Unit (DIU) Commercialization Fellowship**. Contributed to an offline sensor-fusion prototype and real-time dashboard for national-security applications. Python + React.
 - **[Event Analytics Platform](https://github.com/meelod/event-analytics)** — Mixpanel-style analytics with natural-language → SQL via GPT-4o. FastAPI + React + DuckDB.
 - **[PartSelect RAG Chatbot](https://github.com/meelod/rag-chatbot)** — Product assistant with semantic search over scraped docs. React + Node + ChromaDB.
 - **[Analogous Document Discovery](https://github.com/meelod/web-crawler)** — Crawler that finds all versions of a recurring document from a seed URL. FastAPI + Gemini + SSE streaming.
