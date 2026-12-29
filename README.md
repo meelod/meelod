@@ -17,10 +17,10 @@ I didn't really know what clothes I had, so I built a place to see them all and 
 - React, TypeScript and Node. The model pictures are AI-made and labeled that way
 
 ### 📄 [arXiv Trend Radar](https://radar.meelodwaheed.com)
-Daily AI briefings + weekly trend and gap analysis surfacing research-industry mismatches and startup ideas from arXiv. Ingests roughly 1,500 papers/day across 14 CS/EE/quant categories.
-- Python OAI-PMH pipeline + React/TypeScript/Vite frontend on Vercel
-- KMeans clustering on `text-embedding-3-small` with week-over-week centroid delta tracking
-- Two-stage LLM synthesis with structured outputs: `gpt-4o-mini` for daily briefings, `gpt-5.4` for trend/gap analysis
+Daily arXiv briefings, weekly trends, and a running AI policy reading list. Sorts new papers across 15 categories without a paid API.
+- Python pipeline on GitHub Actions, with a React/TypeScript/Vite frontend on Vercel
+- Open-source embeddings (`bge-small-en-v1.5`) and KMeans clustering, tracked week to week
+- Growth measured by each topic's share of arXiv, so holidays and deadlines don't skew it
 
 ### 🎮 [Drum Beat VR](https://meelod-waheed.itch.io/drum-beat-vr)
 Immersive VR drumming game built in Unity/C# for Oculus Quest. [Watch the demo](https://www.linkedin.com/posts/meelod_check-out-my-project-httpslnkdinepbn2eqt-activity-7201341496216743936-2Rps).
