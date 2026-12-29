@@ -16,7 +16,7 @@ I didn't really know what clothes I had, so I built a place to see them all and 
 - Built for sharing: visitors can try everything, only I can change it, and my personal details are left out of the public version
 - React, TypeScript and Node. The model pictures are AI-made and labeled that way
 
-### 📄 [arXiv Trend Radar](https://arxiv-trend-radar.vercel.app)
+### 📄 [arXiv Trend Radar](https://radar.meelodwaheed.com)
 Daily AI briefings + weekly trend and gap analysis surfacing research-industry mismatches and startup ideas from arXiv. Ingests roughly 1,500 papers/day across 14 CS/EE/quant categories.
 - Python OAI-PMH pipeline + React/TypeScript/Vite frontend on Vercel
 - KMeans clustering on `text-embedding-3-small` with week-over-week centroid delta tracking
