@@ -27,7 +27,7 @@ Daily arXiv briefings, weekly trends, and a running AI policy reading list. Sort
 Does AI help people equally well in Dari? This gives a model the same everyday task in English, Afghan Dari, Iranian Persian and Dari typed in Latin letters, then compares the answers. [Code and data](https://github.com/meelod/dariproject).
 - Two open-source Python packages: a toolkit for Afghan Dari text, and a benchmark that compares languages task by task
 - The site shows every task, model answer and score, with nothing typed in by hand
-- Early stage: the 20 pilot tasks are AI-drafted and still need review by Dari speakers, so there are no research findings yet
+- Early stage: the 20 pilot tasks still need review by Dari speakers, so there are no research findings yet
 
 ### 🎮 [Drum Beat VR](https://meelod-waheed.itch.io/drum-beat-vr)
 Immersive VR drumming game built in Unity/C# for Oculus Quest. [Watch the demo](https://www.linkedin.com/posts/meelod_check-out-my-project-httpslnkdinepbn2eqt-activity-7201341496216743936-2Rps).
